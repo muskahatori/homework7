@@ -1,0 +1,11 @@
+ .block {
+    width: 350px;
+    height: 350px;
+    margin: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    font-size: 48px;
+    font-family: sans-serif;
+}
