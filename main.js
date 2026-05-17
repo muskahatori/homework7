@@ -1,10 +1,24 @@
 const n = +prompt('Введите количество кубиков');
-let colors = ['red', 'black', 'green'];
+
+
+function getColor(i) {
+  const remainder = (i - 1) % 3;
+  if (remainder === 0) {
+    return 'red';
+  } else if (remainder === 1) {
+    return 'black';
+  } else {
+    return 'green';
+  }
+}
+
+
+function createBlock(number, color) {
+  console.log(`Кубик №${number} — цвет: ${color}`);
+}
+
 
 for (let i = 1; i <= n; i++) {
-  let block = document.createElement('div');
-  block.className = 'block';
-  block.style.backgroundColor = colors[(i - 1) % 3];
-  block.innerText = i;
-  document.body.appendChild(block);
+  const color = getColor(i);
+  createBlock(i, color);
 }
